@@ -1,0 +1,8 @@
+[
+  { "name": "غیر داستانی", "items": 302, "icon": "/images/Non Fiction icon (1).svg" },
+  { "name": "داستانی", "items": 115, "icon": "/images/Non Fiction icon (2).svg" },
+  { "name": "تاریخی", "items": 552, "icon": "/images/Non Fiction icon (3).svg" },
+  { "name": "اشعار", "items": 1000, "icon": "/images/Non Fiction icon (4).svg" },
+  { "name": "ترسناک", "items": 60, "icon": "/images/Non Fiction icon (5).svg" },
+  { "name": "فضایی", "items": 140, "icon": "/images/Non Fiction icon (6).svg" }
+]

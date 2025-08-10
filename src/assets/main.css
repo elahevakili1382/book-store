@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  direction: rtl;
+  text-align: right;
+  background-color: #bfb7b6;
+  background-image:
+    radial-gradient(circle at center, rgba(255, 255, 255, 0.3), transparent),
+    linear-gradient(to right, #d8d5d2, #ebebe7);
+  font-family: 'Vazirmatn'; /* یا هر فونت فارسی دیگه */
+}
+@font-face {
+  font-family: 'Vazirmatn';
+  src:
+    url('./fonts/Vazirmatn-Regular.woff2') format('woff2'),
+    url('./fonts/Vazirmatn-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
