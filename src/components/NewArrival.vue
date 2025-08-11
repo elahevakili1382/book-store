@@ -23,7 +23,7 @@
 
     <Swiper
       :slidesPerView="'auto'"
-      :spaceBetween="16"
+      :spaceBetween="10"
       ref="swiperRef"
       grabCursor
       class="!overflow-hidden"

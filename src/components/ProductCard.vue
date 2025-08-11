@@ -1,6 +1,6 @@
 <template>
   <div
-    class="flex flex-col justify-center items-center py-2 max-w-[210px] xs:max-w-full xs:px-4 rounded-xl shadow hover:shadow-lg transition"
+    class="flex flex-col justify-center items-center py-2 max-w-[210px] h-[560px] xs:max-w-full xs:px-4 transition hover:shadow-xl hover:rounded-2xl hover:scale-105"
   >
     <div class="w-full flex-shrink-0">
       <img

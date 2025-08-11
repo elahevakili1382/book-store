@@ -4,6 +4,8 @@
   <NewArrival />
   <BestSelling />
   <DealsOfDay />
+  <ShopWithUs />
+  <joinUs />
 </template>
 
 <script setup>
@@ -14,6 +16,8 @@ import { useCategoryStore } from '@/stores/categories'
 import { onMounted } from 'vue'
 import BestSelling from '@/components/BestSelling.vue'
 import DealsOfDay from '@/components/DealsOfDay.vue'
+import ShopWithUs from '@/components/ShopWithUs.vue'
+import joinUs from '@/components/joinUs.vue'
 
 const categoryStore = useCategoryStore()
 

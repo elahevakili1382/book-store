@@ -5,7 +5,7 @@
 body {
   direction: rtl;
   text-align: right;
-  background-color: #bfb7b6;
+  background-color: rgba(241, 242, 238, 0.45);
   background-image:
     radial-gradient(circle at center, rgba(255, 255, 255, 0.3), transparent),
     linear-gradient(to right, #d8d5d2, #ebebe7);

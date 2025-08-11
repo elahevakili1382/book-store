@@ -7,7 +7,7 @@
       <img
         :src="product.cover"
         alt="product image"
-        class="w-full h-[250px] sm:h-[250px] object-cover rounded-xl"
+        class="w-full h-[250px] sm:h-full object-cover rounded-xl"
       />
     </div>
 
@@ -31,11 +31,18 @@
         </div>
         <p class="text-[#848C8E] text-xs">140 نظر</p>
       </div>
+      <!-- بخش فروش رفته -->
+      <div class="w-full sm:w-[200px]">
+        <p class="text-sm sm:text-base">فروش رفته <span class="font-bold">21/99</span></p>
+        <div class="relative w-full h-2 bg-[#848C8E] rounded-lg mb-5">
+          <div class="absolute bg-[#DCF763] w-[70%] h-full rounded-lg"></div>
+        </div>
+      </div>
 
       <!-- دکمه افزودن -->
       <button
         type="button"
-        class="bg-[#435058] rounded-full text-white flex items-center justify-center gap-2 px-4 sm:px-6 py-1.5 sm:py-2 hover:bg-[#5b6a6a] transition whitespace-nowrap text-xs sm:text-sm"
+        class="w-full sm:w-[200px] bg-[#435058] rounded-full text-white flex items-center justify-center gap-2 px-4 sm:px-6 py-1.5 sm:py-2 hover:bg-[#5b6a6a] transition whitespace-nowrap text-lg"
       >
         افزودن به سبد
         <img src="/images/user.svg" alt="add to cart icon" class="w-3 h-3 sm:w-4 sm:h-4" />
